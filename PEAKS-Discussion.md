@@ -5,10 +5,10 @@ Optimize the energy efficiency improvement at a certain moment when scheduling a
 The default strategy would be spreading when all nodes are with the same frequency.
 The strategy for nodes with varying frequencies need to be studied.
 
-## Goal 2
+### Goal 2
 Optimize the total energy consumption. The default strategy would be packing pod to node with higher frequency and higher utilization.
 
-## Goal 3
+### Goal 3
 Find the trade-off between total energy consumption (long term goal) and the energy efficiency improvement (intermediate goal).
 
 - For nodes with the same frequency, we need to draw the curve of weighted sum of two objectives to find the optimal utilization.
