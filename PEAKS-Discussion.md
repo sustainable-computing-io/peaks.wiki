@@ -1,6 +1,6 @@
 # Goals
 
-## Goal 1 
+### Goal 1 
 Optimize the energy efficiency improvement at a certain moment when scheduling a pod
 The default strategy would be spreading when all nodes are with the same frequency.
 The strategy for nodes with varying frequencies need to be studied.
